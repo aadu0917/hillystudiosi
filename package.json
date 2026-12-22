@@ -1,0 +1,12 @@
+{
+  "name": "hilly-studios",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node -e \"require('fs').cpSync('public','dist',{recursive:true})\"",
+    "start": "node server.js"
+  }
+}
